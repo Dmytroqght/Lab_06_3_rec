@@ -1,0 +1,6 @@
+﻿  Lab_06_3_rec.cpp
+C:\Student\Lab_06_3_rec\Lab_06_3_rec.cpp(83,9): warning C4984: 'if constexpr' is a C++17 language extension
+      C:\Student\Lab_06_3_rec\Lab_06_3_rec.cpp(16,6):
+      This diagnostic occurred in the compiler generated function 'void Create(T *,const int,const T,const T,int)'
+  
+  Lab_06_3_rec.vcxproj -> C:\Student\Lab_06_3_rec\x64\Debug\Lab_06_3_rec.exe
